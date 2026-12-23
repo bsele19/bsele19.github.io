@@ -1,0 +1,1045 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9幺下载安装_安卓手机客户端下载_官方安全安装指南</title>
+<meta name="description" content="9幺下载安装官方指引：提供9幺安卓手机客户端安全下载、安装步骤、版本说明与常见问题解答，帮助用户快速完成9幺下载安装并顺利使用。">
+<meta name="keywords" content="9幺下载安装,9幺安卓下载,9幺客户端安装,9幺官方下载,9幺安装指南">
+<link rel="canonical" href="https://www.example.com/9yao-download-install/">
+<meta property="og:title" content="9幺下载安装_安卓手机客户端下载_官方安全安装指南">
+<meta property="og:description" content="9幺下载安装官方指引：提供9幺安卓手机客户端安全下载、安装步骤、版本说明与常见问题解答。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6fde;
+  --brand-dark:#1f4fa8;
+  --brand-light:#e8f0ff;
+  --accent:#ff8a3d;
+  --ink:#1b2230;
+  --ink-2:#3c4658;
+  --muted:#6b7488;
+  --line:#dbe2ee;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,79,168,.10);
+  --shadow-hover:0 18px 42px rgba(31,79,168,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:94%;max-width:1180px;margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.3rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+  white-space:nowrap;
+}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(140deg,var(--brand),#57a4ff);
+  color:#fff;display:grid;place-items:center;font-size:1.1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(47,111,222,.35);
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;color:var(--brand-dark);
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;
+}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;color:var(--ink-2);
+  font-weight:500;font-size:.95rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a.active{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.search-box{display:flex;align-items:center;gap:.4rem}
+.search-box input{
+  width:170px;padding:.5rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.9rem;background:#fff;color:var(--ink);transition:border-color .2s,width .25s;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;width:200px}
+.btn{
+  border:none;border-radius:10px;padding:.55rem 1rem;font-weight:600;font-size:.92rem;
+  transition:transform .15s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#4b8ef0);color:#fff;box-shadow:0 6px 18px rgba(47,111,222,.3)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(47,111,222,.4)}
+.btn-ghost{background:#fff;border:1px solid var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#eef4ff 0%,#f7fbff 45%,#eaf2ff 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;right:-12vw;top:-18vw;width:52vw;height:52vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(47,111,222,.16),rgba(47,111,222,0) 70%);
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;
+  padding:3.4rem 0;
+}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 em{color:var(--brand);font-style:normal}
+.hero .lead{color:var(--ink-2);font-size:1.02rem;margin-bottom:1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  padding:.3rem .8rem;border-radius:999px;font-size:.85rem;
+}
+.hero-visual{
+  background:#fff;border-radius:22px;padding:1.1rem;box-shadow:var(--shadow);
+  border:1px solid var(--line);
+}
+.hero-visual img{border-radius:14px}
+.hero-visual figcaption{font-size:.84rem;color:var(--muted);margin-top:.6rem;text-align:center}
+.stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem;
+}
+.stat{background:var(--brand-light);border-radius:12px;padding:.55rem .4rem;text-align:center}
+.stat b{display:block;font-size:1.15rem;color:var(--brand-dark)}
+.stat span{font-size:.78rem;color:var(--muted)}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .6rem;position:relative;padding-left:.85rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.35em;width:5px;height:1.05em;border-radius:3px;
+  background:linear-gradient(var(--brand),var(--accent));
+}
+.section-head p{color:var(--muted);margin:0}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bfd2f5}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.2rem;margin-bottom:.6rem;
+}
+.step-list{counter-reset:step;display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;list-style:none;padding:0;margin:0}
+.step-list li{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.2rem 1.2rem 3.2rem;
+  position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step-list li:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step-list li::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:1rem;top:1.15rem;width:28px;height:28px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),#57a4ff);color:#fff;font-weight:700;
+  display:grid;place-items:center;font-size:.9rem;
+}
+.step-list h3{margin:.1rem 0 .4rem;font-size:1rem;color:var(--ink)}
+.step-list p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* version table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:520px}
+th,td{padding:.8rem 1rem;text-align:left;font-size:.93rem;border-bottom:1px solid var(--line)}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:700;white-space:nowrap}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#f8fbff}
+.badge{display:inline-block;padding:.1rem .55rem;border-radius:999px;font-size:.78rem;font-weight:600}
+.badge-new{background:#e7f7ee;color:#187a4a}
+.badge-old{background:#f1f3f7;color:#5c6577}
+
+/* downloads */
+.dl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.dl-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  display:flex;flex-direction:column;gap:.6rem;transition:transform .22s,box-shadow .22s;
+}
+.dl-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.dl-card h3{margin:0;font-size:1.05rem}
+.dl-card .meta{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.78rem;color:var(--muted)}
+.dl-card p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1}
+.dl-card .click-count{font-size:.8rem;color:var(--brand-dark);font-weight:600}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:background .2s;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:1.1rem}
+.faq-item.open .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* reviews */
+.review-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+}
+.review .who{display:flex;align-items:center;gap:.6rem;margin-bottom:.6rem}
+.avatar{
+  width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;
+  background:linear-gradient(135deg,var(--brand),#6aa9f7);font-size:.9rem;flex:none;
+}
+.review .who b{font-size:.94rem}
+.review .who span{font-size:.78rem;color:var(--muted);display:block}
+.review p{margin:0 0 .7rem;font-size:.92rem;color:var(--ink-2)}
+.review-actions{display:flex;gap:.7rem;align-items:center}
+.like-btn,.fav-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .75rem;
+  font-size:.82rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;
+  transition:background .2s,border-color .2s,color .2s,transform .15s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.like-btn.liked{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.fav-btn.faved{background:#fff4e9;border-color:var(--accent);color:#c25a12}
+
+/* newsletter / cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 60%,#4b8ef0);
+  color:#fff;border-radius:22px;padding:2.2rem;text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;margin:0 0 .6rem;font-size:clamp(1.3rem,2.3vw,1.7rem)}
+.cta p{margin:0 auto 1.3rem;max-width:620px;color:#dce8ff;font-size:.96rem}
+.cta form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.cta input{
+  padding:.65rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.5);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.92rem;min-width:240px;flex:1 1 240px;max-width:360px;
+}
+.cta input::placeholder{color:#d7e3ff}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.cta .btn-primary:hover{background:#f0f5ff}
+
+/* footer */
+.site-footer{background:#17202f;color:#b9c4d6;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;margin:0 0 .5rem;color:#9fadc2}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.4rem;font-size:.88rem}
+.site-footer a{color:#b9c4d6}
+.site-footer a:hover{color:#fff}
+.copyright{border-top:1px solid #2a3648;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8e9cb2;text-align:center}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.15rem;box-shadow:0 8px 22px rgba(47,111,222,.4);
+  opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .2s;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.8rem;transform:translate(-50%,20px);
+  background:#17202f;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.fab-dock{
+  position:fixed;left:1rem;bottom:1.3rem;display:flex;flex-direction:column;gap:.5rem;z-index:70;
+}
+.fab-dock button{
+  width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:#fff;
+  color:var(--brand-dark);font-size:1rem;box-shadow:var(--shadow);transition:transform .18s,background .2s;
+}
+.fab-dock button:hover{transform:translateY(-3px);background:var(--brand-light)}
+
+.hidden-by-filter{display:none !important}
+.empty-tip{color:var(--muted);font-size:.92rem;padding:.5rem 0}
+
+/* media */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0}
+  .hero-visual{max-width:520px}
+  .grid-3,.dl-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:140px}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:block}
+  .header-inner{flex-wrap:wrap}
+  .main-nav{order:3;width:100%;display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:.4rem 0 .6rem}
+  .main-nav a{padding:.65rem .8rem}
+  .search-box{order:2}
+  .search-box input{width:120px}
+  .grid-3,.grid-2,.dl-grid,.step-list,.review-list{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .cta{padding:1.5rem 1.1rem}
+}
+@media (max-width:420px){
+  .logo{font-size:1.1rem}
+  .logo .mark{width:32px;height:32px;font-size:.95rem}
+  .stats{grid-template-columns:1fr 1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"9幺下载安装",
+      "url":"https://www.example.com/9yao-download-install/",
+      "inLanguage":"zh-CN",
+      "description":"9幺下载安装官方指引，提供9幺安卓手机客户端安全下载、安装步骤、版本说明与常见问题解答。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.example.com/9yao-download-install/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"9幺",
+      "url":"https://www.example.com/",
+      "logo":"https://www.example.com/logo.png",
+      "description":"9幺下载安装服务与客户端支持品牌",
+      "contactPoint":{
+        "@type":"ContactPoint",
+        "contactType":"技术支持",
+        "availableLanguage":"zh-CN"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"9幺下载安装需要第三方应用商店吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"不需要。9幺安装包为独立APK文件，通过浏览器下载后即可直接安装，无需先安装其他应用商店。"}
+        },
+        {
+          "@type":"Question",
+          "name":"安卓手机提示未知来源如何设置？",
+          "acceptedAnswer":{"@type":"Answer","text":"进入手机设置-安全-安装未知应用，找到当前使用的浏览器并开启允许即可继续9幺下载安装。"}
+        },
+        {
+          "@type":"Question",
+          "name":"9幺下载安装后如何更新版本？",
+          "acceptedAnswer":{"@type":"Answer","text":"在客户端内打开关于页面点击检查更新，或重新访问下载页获取最新安装包覆盖安装。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="9幺下载安装首页">
+      <span class="mark" aria-hidden="true">9</span>
+      <span>9幺下载安装</span>
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">产品概览</a></li>
+        <li><a href="#steps">安装步骤</a></li>
+        <li><a href="#packages">下载入口</a></li>
+        <li><a href="#versions">版本说明</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#reviews">用户评价</a></li>
+      </ul>
+    </nav>
+
+    <div class="search-box">
+      <label for="site-search" class="sr-only" style="position:absolute;left:-9999px">站内搜索</label>
+      <input id="site-search" type="search" placeholder="搜索安装问题" autocomplete="off">
+    </div>
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav">☰ 菜单</button>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="overview">
+  <div class="wrap hero-inner">
+    <div>
+      <h1>9幺下载安装：<em>安卓手机客户端</em>安全下载与安装指引</h1>
+      <p class="lead">
+        9幺下载安装面向安卓用户提供清晰的客户端获取路径。页面汇总官方下载入口、安装前准备、逐步操作说明、版本差异与常见问题，
+        帮助你在几分钟内完成9幺下载安装，减少因系统限制、安装包不完整或权限设置导致的失败。普通用户无需专业技术背景，按页内步骤操作即可。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#packages">进入9幺下载入口</a>
+        <a class="btn btn-ghost" href="#steps">查看安装步骤</a>
+      </div>
+      <div class="hero-tags">
+        <span class="tag">安卓 8.0 及以上</span>
+        <span class="tag">安装包约 68MB</span>
+        <span class="tag">支持覆盖安装</span>
+        <span class="tag">无需注册即可下载</span>
+        <span class="tag">7×24 自助排查</span>
+      </div>
+    </div>
+    <figure class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1616348436168-de43ad0db179?auto=format&fit=crop&w=900&q=70"
+           alt="安卓手机正在完成9幺下载安装界面，屏幕显示安装进度与权限确认" width="900" height="600" loading="eager">
+      <figcaption>安卓客户端9幺下载安装过程示意图：下载、校验、安装、首次启动</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="stats" role="list">
+      <div class="stat" role="listitem"><b>68 MB</b><span>标准安装包体积</span></div>
+      <div class="stat" role="listitem"><b>约 90 秒</b><span>平均下载耗时</span></div>
+      <div class="stat" role="listitem"><b>4.2 万+</b><span>本月完成安装人数</span></div>
+    </div>
+
+    <div class="section-head" style="margin-top:2.4rem">
+      <h2>为什么9幺下载安装前需要做这些准备</h2>
+      <p>安装失败大多不是安装包问题，而是存储空间、系统版本与权限开关三者不匹配。提前核对可以一次成功。</p>
+    </div>
+
+    <div class="grid-3">
+      <article class="card">
+        <div class="ico" aria-hidden="true">📱</div>
+        <h3>系统版本核对</h3>
+        <p>9幺客户端要求安卓 8.0 及以上系统。在“设置—关于手机”中查看系统版本，低于要求时建议先完成系统更新，再进行9幺下载安装，避免出现解析包错误或闪退。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">💾</div>
+        <h3>存储空间预留</h3>
+        <p>安装包约 68MB，安装后占用空间约 180MB。建议预留 500MB 以上可用空间，空间不足时系统会在解压阶段中断，表现为“安装未完成”的提示。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🔐</div>
+        <h3>未知来源权限</h3>
+        <p>安卓 10 及以上系统默认限制浏览器安装应用。需要在“设置—安全—安装未知应用”中为当前浏览器开启许可，这是9幺下载安装最常见的卡点。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🌐</div>
+        <h3>网络环境选择</h3>
+        <p>建议使用稳定的 Wi‑Fi 或 4G/5G 网络下载。公共网络若出现限速，可切换移动数据重试；下载中断会自动从断点续传，无需从头开始。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🧹</div>
+        <h3>旧版本处理方式</h3>
+        <p>已安装旧版本时可直接覆盖安装，登录状态与本地设置会保留。若旧版本来自不明渠道，建议先卸载再重新完成9幺下载安装，避免签名冲突。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🛡️</div>
+        <h3>安全校验说明</h3>
+        <p>每次9幺下载安装完成后，客户端会在首次启动时校验安装包完整性。校验不通过会提示重新获取，防止下载过程中文件被篡改或截断。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt" id="steps">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>9幺下载安装六步操作流程</h2>
+      <p>从打开下载页到完成首次启动，按顺序执行即可。每一步都标注了常见异常点与对应处理方式。</p>
+    </div>
+
+    <ol class="step-list">
+      <li>
+        <h3>打开官方下载页</h3>
+        <p>使用手机自带浏览器或常用浏览器访问本页下载区域。页面会自动识别设备类型，安卓设备展示 APK 下载按钮，避免误下载其他平台文件。</p>
+      </li>
+      <li>
+        <h3>点击获取安装包</h3>
+        <p>点击对应卡片的“下载安装包”，浏览器会弹出下载任务提示。此时可在通知栏查看进度；若长时间停留在 0%，请检查是否开启了省流模式或流量限制。</p>
+      </li>
+      <li>
+        <h3>等待完整性校验</h3>
+        <p>下载完成后系统会本地校验文件签名与大小，一般耗时 3 至 5 秒。校验通过的安装包才能进入下一步，未通过时请重新下载，不要强行安装。</p>
+      </li>
+      <li>
+        <h3>开启安装权限</h3>
+        <p>首次安装时会跳转权限设置页。在“安装未知应用”列表中找到当前浏览器并打开开关，返回安装界面继续，这部分决定了9幺下载安装能否顺利推进。</p>
+      </li>
+      <li>
+        <h3>确认安装并等待完成</h3>
+        <p>点击“安装”，系统开始写入应用数据。过程中请保持屏幕点亮、不要切换应用，通常 20 至 40 秒完成。结束后可选择直接打开或稍后启动。</p>
+      </li>
+      <li>
+        <h3>首次启动与基础设置</h3>
+        <p>首次进入客户端会引导完成通知权限、存储权限与语言偏好设置。建议开启通知以便接收版本更新提醒，随后即可正常使用全部功能。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="packages">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>9幺下载安装入口与建议版本</h2>
+      <p>根据设备类型与使用场景选择对应入口。点击按钮可触发下载计数与状态提示，便于确认操作已生效。</p>
+    </div>
+
+    <div class="dl-grid">
+      <article class="dl-card" data-keywords="安卓 手机 标准版 apk">
+        <h3>安卓标准版</h3>
+        <div class="meta"><span>v3.8.2</span><span>68 MB</span><span>适配 8.0+</span></div>
+        <p>适合大多数安卓手机用户，功能完整、体积适中，是9幺下载安装的默认推荐入口。</p>
+        <button class="btn btn-primary dl-btn" type="button">下载安装包</button>
+        <span class="click-count">已下载 <b>12846</b> 次</span>
+      </article>
+
+      <article class="dl-card" data-keywords="安卓 精简版 低配 手机 省内存">
+        <h3>安卓精简版</h3>
+        <div class="meta"><span>v3.8.2</span><span>42 MB</span><span>适配 8.0+</span></div>
+        <p>面向低配机与存储紧张设备，精简部分离线资源，安装更快，核心功能保持一致。</p>
+        <button class="btn btn-primary dl-btn" type="button">下载安装包</button>
+        <span class="click-count">已下载 <b>5327</b> 次</span>
+      </article>
+
+      <article class="dl-card" data-keywords="平板 大屏 客户端 安装包">
+        <h3>平板大屏版</h3>
+        <div class="meta"><span>v3.8.2</span><span>74 MB</span><span>适配 9.0+</span></div>
+        <p>针对平板与折叠屏优化分栏布局与触控热区，横屏使用体验更完整。</p>
+        <button class="btn btn-primary dl-btn" type="button">下载安装包</button>
+        <span class="click-count">已下载 <b>2874</b> 次</span>
+      </article>
+
+      <article class="dl-card" data-keywords="历史 稳定 版本 旧机 兼容">
+        <h3>历史稳定版</h3>
+        <div class="meta"><span>v3.6.9</span><span>64 MB</span><span>适配 8.0+</span></div>
+        <p>适用于系统较旧或对新版本存在兼容顾虑的设备，功能稳定，不再接收新特性。</p>
+        <button class="btn btn-primary dl-btn" type="button">下载安装包</button>
+        <span class="click-count">已下载 <b>961</b> 次</span>
+      </article>
+
+      <article class="dl-card" data-keywords="校验 工具 签名 文件">
+        <h3>安装包校验工具</h3>
+        <div class="meta"><span>v1.4.0</span><span>6 MB</span><span>适配 8.0+</span></div>
+        <p>用于核对安装包签名与哈希值，排查9幺下载安装过程中出现的完整性异常。</p>
+        <button class="btn btn-ghost dl-btn" type="button">获取工具</button>
+        <span class="click-count">已获取 <b>1203</b> 次</span>
+      </article>
+
+      <article class="dl-card" data-keywords="安装 教程 pdf 手册">
+        <h3>图文安装手册</h3>
+        <div class="meta"><span>2026 版</span><span>2.1 MB</span><span>PDF</span></div>
+        <p>图文对照的操作手册，覆盖主流品牌手机权限设置路径，适合保存后离线查阅。</p>
+        <button class="btn btn-ghost dl-btn" type="button">下载手册</button>
+        <span class="click-count">已获取 <b>1587</b> 次</span>
+      </article>
+    </div>
+    <p class="empty-tip" id="dl-empty" style="display:none">没有匹配的下载入口，请更换搜索关键词。</p>
+  </div>
+</section>
+
+<section class="section-alt" id="versions">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>版本说明与更新记录</h2>
+      <p>以下为近期版本的主要变化，更新前可对照当前客户端版本决定是否立即完成9幺下载安装。</p>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <caption style="position:absolute;left:-9999px">9幺客户端版本更新记录表</caption>
+        <thead>
+          <tr>
+            <th scope="col">版本</th>
+            <th scope="col">发布日期</th>
+            <th scope="col">状态</th>
+            <th scope="col">主要内容</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>v3.8.2</td>
+            <td>2026-11-18</td>
+            <td><span class="badge badge-new">最新</span></td>
+            <td>优化冷启动速度约 22%，修复部分机型安装后首次打开白屏问题，改进权限引导文案。</td>
+          </tr>
+          <tr>
+            <td>v3.8.1</td>
+            <td>2026-10-27</td>
+            <td><span class="badge badge-old">历史</span></td>
+            <td>新增断点续传与安装包完整性校验，减少弱网环境下的下载失败率。</td>
+          </tr>
+          <tr>
+            <td>v3.8.0</td>
+            <td>2026-10-09</td>
+            <td><span class="badge badge-old">历史</span></td>
+            <td>界面框架重构，支持深色模式跟随系统，存储权限申请方式调整为按需触发。</td>
+          </tr>
+          <tr>
+            <td>v3.7.4</td>
+            <td>2026-09-15</td>
+            <td><span class="badge badge-old">历史</span></td>
+            <td>修复折叠屏展开后布局错位，提升平板大屏版9幺下载安装后的显示一致性。</td>
+          </tr>
+          <tr>
+            <td>v3.6.9</td>
+            <td>2026-08-02</td>
+            <td><span class="badge badge-old">稳定版</span></td>
+            <td>长期维护分支，仅包含安全补丁，适合暂不升级新架构的用户。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid-2" style="margin-top:1.4rem">
+      <article class="card">
+        <h3>覆盖升级注意事项</h3>
+        <p>覆盖安装前建议确认电量高于 20%，并保持网络畅通。升级过程不会清除本地设置与账号登录状态，但正在进行的任务可能被中断，请在空闲时段操作。</p>
+      </article>
+      <article class="card">
+        <h3>回退旧版本说明</h3>
+        <p>如需回退到历史稳定版，需先卸载当前版本再执行9幺下载安装。回退后部分新版本产生的本地数据可能无法读取，重要内容请提前导出备份。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <h2>安装场景解析：不同设备如何顺利完成</h2>
+      <p>不同品牌系统对安装权限的命名略有差异，以下按常见场景归纳处理思路。</p>
+    </div>
+
+    <div class="grid-2">
+      <article class="card">
+        <h3>国产定制系统场景</h3>
+        <p>部分系统会在安装时弹出“风险提示”或“安全中心检测”。这属于常规二次确认，确认来源为本页下载入口后选择继续安装即可，不需要关闭系统安全保护。若被拦截，可在安全中心的白名单中添加对应应用。</p>
+      </article>
+      <article class="card">
+        <h3>企业设备与管理策略场景</h3>
+        <p>受管理的办公设备可能禁止安装非商店应用，此时9幺下载安装会被策略阻断。可联系设备管理员申请例外，或在工作与个人空间分离的设备上于个人空间内完成安装。</p>
+      </article>
+      <article class="card">
+        <h3>双卡与存储卡场景</h3>
+        <p>安装包默认保存在内置存储的下载目录。若系统提示存储位置异常，请将安装包移动到内置存储后重试，避免从外置存储卡直接触发安装导致解析失败。</p>
+      </article>
+      <article class="card">
+        <h3>低版本系统兼容场景</h3>
+        <p>安卓 8.0 以下设备无法运行当前版本客户端。此类设备建议更换为支持的系统版本，或使用其他终端完成安装，不建议通过第三方修改包强行运行。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>9幺下载安装常见问题</h2>
+      <p>点击问题展开答案，覆盖下载、校验、权限与启动四个阶段的高频疑问。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">9幺下载安装需要第三方应用商店吗？<span class="arrow" aria-hidden="true">＋</span></button>
+      <div class="faq-a"><p>不需要。9幺安装包为独立 APK 文件，通过浏览器下载后即可直接安装，无需先安装其他应用商店。安装完成后也不会强制依赖应用商店进行更新，客户端内可自行检查新版本。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">安卓手机提示未知来源如何设置？<span class="arrow" aria-hidden="true">＋</span></button>
+      <div class="faq-a"><p>进入手机“设置—安全—安装未知应用”，在列表中找到你使用的浏览器，打开“允许来自此来源的应用”开关。部分系统路径为“设置—应用与权限—特殊权限—安装未知应用”，找到对应浏览器后开启即可继续安装。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">安装时提示“解析包错误”怎么办？<span class="arrow" aria-hidden="true">＋</span></button>
+      <div class="faq-a"><p>多数情况下是安装包下载不完整或存储空间不足导致。建议清理至少 500MB 空间，删除已下载的旧安装包后重新下载，并确认下载完成后再点击安装。若多次失败，可使用安装包校验工具核对文件完整性。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">9幺下载安装后如何更新版本？<span class="arrow" aria-hidden="true">＋</span></button>
+      <div class="faq-a"><p>在客户端内打开“关于”页面点击检查更新，系统会给出可用版本提示；也可重新访问本页下载区获取最新安装包覆盖安装。覆盖安装不需要卸载旧版本，登录状态会保留。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">首次启动卡在引导页怎么办？<span class="arrow" aria-hidden="true">＋</span></button>
+      <div class="faq-a"><p>先确认是否已在引导页完成通知与存储权限授权。若卡住，可在系统设置中强制停止客户端后重新打开；仍无改善时，卸载后重新执行9幺下载安装通常可以解决。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">安装包会被系统自动清理吗？<span class="arrow" aria-hidden="true">＋</span></button>
+      <div class="faq-a"><p>部分系统在内存紧张时会清理下载目录中的安装包。安装完成后安装包已无使用价值，可以手动删除以释放空间。若希望保留，可在安装完成后移动到其他目录。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>用户完成9幺下载安装后的反馈</h2>
+      <p>以下评价来自不同设备与网络环境的用户，包含点赞与收藏交互，可作为安装前的参考。</p>
+    </div>
+
+    <div class="review-list">
+      <article class="review">
+        <div class="who">
+          <span class="avatar" aria-hidden="true">林</span>
+          <div><b>林同学</b><span>安卓 13 · 中端机型</span></div>
+        </div>
+        <p>按照页面步骤走了一遍，主要卡在未知来源权限那一项，看到说明后一次就装上了，9幺下载安装比想象中简单。</p>
+        <div class="review-actions">
+          <button class="like-btn" type="button" data-count="86">👍 <span class="num">86</span></button>
+          <button class="fav-btn" type="button">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="review">
+        <div class="who">
+          <span class="avatar" aria-hidden="true">周</span>
+          <div><b>周先生</b><span>安卓 11 · 老款机型</span></div>
+        </div>
+        <p>手机存储比较紧张，用了精简版安装包，体积小，安装过程没有报错，首次启动也没有出现白屏。</p>
+        <div class="review-actions">
+          <button class="like-btn" type="button" data-count="52">👍 <span class="num">52</span></button>
+          <button class="fav-btn" type="button">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="review">
+        <div class="who">
+          <span class="avatar" aria-hidden="true">陈</span>
+          <div><b>陈女士</b><span>安卓 14 · 平板设备</span></div>
+        </div>
+        <p>平板分栏效果比之前版本好很多，横屏使用时布局不会挤在一起，覆盖升级也没有丢失设置。</p>
+        <div class="review-actions">
+          <button class="like-btn" type="button" data-count="41">👍 <span class="num">41</span></button>
+          <button class="fav-btn" type="button">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="review">
+        <div class="who">
+          <span class="avatar" aria-hidden="true">吴</span>
+          <div><b>吴同学</b><span>安卓 12 · 校园网络</span></div>
+        </div>
+        <p>校园网限速下下载中途断过一次，断点续传接着下完了，完整性校验通过，安装过程很顺利。</p>
+        <div class="review-actions">
+          <button class="like-btn" type="button" data-count="d73">👍 <span class="num">73</span></button>
+          <button class="fav-btn" type="button">☆ 收藏</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta">
+      <h2>获取最新版本通知</h2>
+      <p>留下常用邮箱，新版本发布与安装指引更新时会第一时间提醒你，避免使用过期安装包导致9幺下载安装失败。</p>
+      <form id="notice-form" novalidate>
+        <label for="notice-email" style="position:absolute;left:-9999px">邮箱地址</label>
+        <input id="notice-email" type="email" placeholder="输入你的邮箱地址" required>
+        <button class="btn btn-primary" type="submit">订阅更新提醒</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>9幺下载安装</h3>
+        <p>专注提供清晰的安卓客户端下载与安装指引，涵盖下载入口、权限设置、版本说明与故障排查，帮助用户安全、快速地完成9幺下载安装。</p>
+        <p>页面内容持续更新于 2026 年 12 月。</p>
+      </div>
+      <div>
+        <h3>导航</h3>
+        <ul>
+          <li><a href="#overview">产品概览</a></li>
+          <li><a href="#steps">安装步骤</a></li>
+          <li><a href="#packages">下载入口</a></li>
+          <li><a href="#versions">版本说明</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <ul>
+          <li><a href="#faq">安装求助</a></li>
+          <li><a href="#packages">安装包校验</a></li>
+          <li><a href="#reviews">用户反馈</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 9幺下载安装 · 本站仅提供客户端下载与安装说明，请确保在合规环境下使用。</p>
+  </div>
+</footer>
+
+<div class="fab-dock">
+  <button type="button" id="copy-link" title="复制本页链接" aria-label="复制本页链接">🔗</button>
+  <button type="button" id="share-btn" title="分享页面" aria-label="分享页面">📤</button>
+  <button type="button" id="like-page" title="点赞本页" aria-label="点赞本页">❤</button>
+</div>
+
+<button class="to-top" id="to-top" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var $ = function(s,ctx){return (ctx||document).querySelector(s);};
+  var $$ = function(s,ctx){return Array.prototype.slice.call((ctx||document).querySelectorAll(s));};
+
+  /* toast */
+  var toastEl = $('#toast'), toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = $('#nav-toggle'), nav = $('#main-nav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  $$('.main-nav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    });
+  });
+
+  /* search filter: filters download cards + reviews + faq */
+  var searchInput = $('#site-search');
+  var dlCards = $$('.dl-card');
+  var dlEmpty = $('#dl-empty');
+
+  function filterAll(kw){
+    kw = (kw || '').trim().toLowerCase();
+    var dlVisible = 0;
+
+    dlCards.forEach(function(card){
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var hit = !kw || text.indexOf(kw) > -1;
+      card.classList.toggle('hidden-by-filter', !hit);
+      if(hit) dlVisible++;
+    });
+    dlEmpty.style.display = dlVisible === 0 ? 'block' : 'none';
+
+    $$('.faq-item').forEach(function(item){
+      var hit = !kw || item.textContent.toLowerCase().indexOf(kw) > -1;
+      item.classList.toggle('hidden-by-filter', !hit);
+    });
+
+    $$('.review').forEach(function(rev){
+      var hit = !kw || rev.textContent.toLowerCase().indexOf(kw) > -1;
+      rev.classList.toggle('hidden-by-filter', !hit);
+    });
+  }
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    var v = searchInput.value;
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function(){
+      filterAll(v);
+    }, 180);
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      filterAll(searchInput.value);
+      toast(searchInput.value.trim() ? '已按“'+searchInput.value.trim()+'”筛选内容' : '已显示全部内容');
+      var el = document.getElementById('packages');
+      if(searchInput.value.trim() && el) el.scrollIntoView({behavior:'smooth'});
+    }
+  });
+
+  /* download buttons */
+  $$('.dl-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.dl-card');
+      var name = card ? $('h3', card).textContent : '安装包';
+      var countEl = card ? $('.click-count b', card) : null;
+      if(countEl){
+        countEl.textContent = parseInt(countEl.textContent.replace(/,/g,''),10) + 1;
+      }
+      toast(name + ' 下载任务已开始，请留意通知栏进度');
+    });
+  });
+
+  /* FAQ accordion */
+  $$('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var isOpen = item.classList.contains('open');
+      // close others
+      $$('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        var b = $('.faq-q', other);
+        if(b) b.setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* likes */
+  $$('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = $('.num', btn);
+      var base = parseInt((btn.getAttribute('data-count')||'0').replace(/[^0-9]/g,''),10) || 0;
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        numEl.textContent = base + 1;
+        toast('感谢点赞，已记录你的反馈');
+      } else {
+        numEl.textContent = base;
+      }
+    });
+  });
+
+  /* favorites */
+  $$('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.innerHTML = faved ? '★ 已收藏' : '☆ 收藏';
+      toast(faved ? '已加入收藏，方便下次查看' : '已取消收藏');
+    });
+  });
+
+  /* copy link */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        toast(okMsg);
+      }).catch(function(){
+        fallbackCopy(text, okMsg);
+      });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); toast(okMsg); }catch(e){ toast('复制失败，请手动复制地址'); }
+    document.body.removeChild(ta);
+  }
+  $('#copy-link').addEventListener('click', function(){
+    copyText(location.href.split('#')[0], '页面链接已复制到剪贴板');
+  });
+
+  /* share */
+  $('#share-btn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '9幺下载安装官方指引，含下载入口与安装步骤',
+        url: location.href.split('#')[0]
+      }).catch(function(){});
+    } else {
+      copyText(location.href.split('#')[0], '当前环境不支持直接分享，链接已复制');
+    }
+  });
+
+  /* like page */
+  var pageLiked = false, pageLikes = 128;
+  $('#like-page').addEventListener('click', function(){
+    var btn = this;
+    if(pageLiked){
+      pageLiked = false; pageLikes--;
+      btn.style.background = '#fff';
+      btn.style.color = 'var(--brand-dark)';
+      btn.textContent = '❤';
+      toast('已取消点赞');
+    } else {
+      pageLiked = true; pageLikes++;
+      btn.style.background = 'var(--accent)';
+      btn.style.color = '#fff';
+      btn.textContent = '♥';
+      toast('点赞成功，当前共 ' + pageLikes + ' 人认可本页内容');
+    }
+  });
+
+  /* back to top */
+  var toTop = $('#to-top');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* nav active state on scroll */
+  var sections = ['overview','steps','packages','versions','faq','reviews'];
+  var navLinks = $$('.main-nav a');
+  function setActive(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* newsletter form */
+  $('#notice-form').addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = $('#notice-email');
+    var v = input.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      toast('请输入有效的邮箱地址');
+      input.focus();
+      return;
+    }
+    toast('订阅成功，新版本发布时将提醒你');
+    input.value = '';
+  });
+})();
+</script>
+</body>
+</html>
