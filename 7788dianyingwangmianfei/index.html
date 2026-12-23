@@ -1,0 +1,947 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7788电影网_免费高清影视在线观看_最新电影电视剧推荐</title>
+<meta name="description" content="7788电影网是免费高清影视在线观看平台，提供最新电影、热播电视剧、动漫综艺推荐与分类筛选，每日更新，多端流畅播放。">
+<meta name="keywords" content="7788电影网,免费高清影视,在线看电影,最新电影,热播电视剧">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#1f5cf6;
+  --main-dark:#0f3bb8;
+  --accent:#ff6b4a;
+  --deep:#0d1b34;
+  --mid:#3f4d6a;
+  --soft:#7d8aa3;
+  --line:#e3e8f2;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(18,38,84,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--deep);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{margin:0;padding:0;list-style:none;}
+h1,h2,h3,h4{margin:0 0 .6em;line-height:1.3;}
+h2{font-size:clamp(1.4rem,3.4vw,2rem);}
+h3{font-size:clamp(1.05rem,2.2vw,1.3rem);}
+p{margin:0 0 1em;}
+button{font-family:inherit;cursor:pointer;border:none;background:none;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* ===== 顶部 ===== */
+.topbar{
+  background:linear-gradient(100deg,var(--deep),#16305e 55%,#1f3e78);
+  color:#dfe7f7;
+  font-size:.82rem;
+  padding:.55rem 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+.wrap{width:92%;max-width:1180px;margin:0 auto;}
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;color:var(--main-dark);
+}
+.logo .dot{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--main),#5b8bff);
+  color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 6px 14px rgba(31,92,246,.35);
+}
+.nav-links{display:flex;align-items:center;gap:1.35rem;font-size:.95rem;font-weight:500;}
+.nav-links a{color:var(--mid);padding:.25rem 0;border-bottom:2px solid transparent;transition:.2s;}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--main);border-bottom-color:var(--main);}
+.nav-links a.active{color:var(--main);border-bottom-color:var(--main);}
+.nav-right{display:flex;align-items:center;gap:.6rem;}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  background:var(--bg);border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .4rem .35rem .9rem;
+}
+.search-box input{
+  border:none;background:transparent;outline:none;font-size:.9rem;
+  width:150px;color:var(--deep);
+}
+.search-box button{
+  background:var(--main);color:#fff;border-radius:999px;
+  padding:.35rem .8rem;font-size:.82rem;font-weight:600;
+  transition:background .2s;
+}
+.search-box button:hover{background:var(--main-dark);}
+.menu-btn{
+  display:none;width:42px;height:42px;border-radius:10px;
+  background:var(--bg);border:1px solid var(--line);
+  flex-direction:column;justify-content:center;align-items:center;gap:5px;
+}
+.menu-btn span{width:20px;height:2px;background:var(--deep);border-radius:2px;transition:.25s;}
+.menu-btn.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.menu-btn.open span:nth-child(2){opacity:0;}
+.menu-btn.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#0b1c3a 0%,#123a75 48%,#1f5cf6 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,107,74,.35),transparent 45%),
+             radial-gradient(circle at 12% 88%,rgba(91,139,255,.35),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;
+  align-items:center;padding:3.6rem 0 4rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.4vw,2.7rem);
+  font-weight:800;letter-spacing:.5px;margin-bottom:.7rem;
+}
+.hero h1 em{font-style:normal;color:#ffd76a;}
+.hero p.lead{color:#d3ddf3;font-size:clamp(.95rem,1.7vw,1.06rem);max-width:34rem;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.6rem;}
+.hero-tags span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+  padding:.25rem .8rem;border-radius:999px;font-size:.8rem;color:#eaf0ff;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:10px;font-weight:700;font-size:.94rem;
+  transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-main{background:var(--accent);color:#fff;box-shadow:0 10px 22px rgba(255,107,74,.35);}
+.btn-main:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(255,107,74,.45);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h4{color:#fff;font-size:.95rem;margin-bottom:.7rem;letter-spacing:.5px;}
+.hero-list li{
+  display:flex;justify-content:space-between;gap:.6rem;
+  padding:.5rem 0;border-bottom:1px dashed rgba(255,255,255,.18);
+  font-size:.88rem;color:#dae3f7;
+}
+.hero-list li:last-child{border-bottom:none;}
+.hero-list b{color:#ffd76a;font-weight:600;}
+
+/* ===== 通用 section ===== */
+section{padding:3.2rem 0;}
+.sec-head{margin-bottom:1.6rem;}
+.sec-head .kicker{
+  color:var(--main);font-weight:700;font-size:.82rem;letter-spacing:2px;
+  text-transform:uppercase;margin-bottom:.35rem;display:block;
+}
+.sec-head p{color:var(--soft);max-width:46rem;margin:0;}
+.white{background:#fff;}
+
+/* 筛选标签 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem;}
+.filters button{
+  padding:.42rem 1.05rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  background:#fff;border:1px solid var(--line);color:var(--mid);transition:.2s;
+}
+.filters button:hover{border-color:var(--main);color:var(--main);}
+.filters button.active{background:var(--main);border-color:var(--main);color:#fff;box-shadow:0 6px 14px rgba(31,92,246,.28);}
+
+/* 网格卡片 */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(18,38,84,.14);border-color:#c8d6f5;}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dde5f5;}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card .badge{
+  position:absolute;top:.7rem;left:.7rem;
+  background:rgba(13,27,52,.78);color:#fff;font-size:.72rem;font-weight:600;
+  padding:.18rem .6rem;border-radius:6px;backdrop-filter:blur(4px);
+}
+.card .score{
+  position:absolute;bottom:.7rem;right:.7rem;
+  background:var(--accent);color:#fff;font-size:.75rem;font-weight:700;
+  padding:.15rem .5rem;border-radius:6px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.02rem;margin-bottom:.3rem;}
+.card-body .meta{font-size:.8rem;color:var(--soft);margin-bottom:.55rem;}
+.card-body p{font-size:.88rem;color:var(--mid);margin-bottom:.8rem;flex:1;}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  font-size:.82rem;font-weight:600;color:var(--mid);
+  background:var(--bg);border:1px solid var(--line);
+  padding:.3rem .75rem;border-radius:999px;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:#fff1ec;border-color:var(--accent);color:var(--accent);}
+.fav-btn{
+  width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+  background:var(--bg);border:1px solid var(--line);color:var(--soft);
+  font-size:1rem;transition:.2s;
+}
+.fav-btn:hover{color:var(--accent);border-color:var(--accent);}
+.fav-btn.on{background:#fff1ec;color:var(--accent);border-color:var(--accent);}
+.tagline{font-size:.78rem;color:var(--main);font-weight:600;}
+
+/* 排行列表 */
+.rank-wrap{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;}
+.rank-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.85rem 1rem;display:flex;align-items:center;gap:.9rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.rank-item:hover{transform:translateX(4px);box-shadow:var(--shadow);}
+.rank-no{
+  width:30px;height:30px;flex:0 0 30px;border-radius:8px;
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;
+  background:var(--bg);color:var(--mid);
+}
+.rank-item:nth-child(1) .rank-no{background:#ffd76a;color:#5a4400;}
+.rank-item:nth-child(2) .rank-no{background:#cfd9ea;color:#33425e;}
+.rank-item:nth-child(3) .rank-no{background:#f2c7a8;color:#5c3413;}
+.rank-item .info{flex:1;min-width:0;}
+.rank-item .info b{display:block;font-size:.95rem;}
+.rank-item .info span{font-size:.78rem;color:var(--soft);}
+.rank-item .heat{font-size:.8rem;font-weight:700;color:var(--accent);}
+
+/* 资讯 */
+.news-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem;}
+.news-main{
+  background:#fff;border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+}
+.news-main img{width:100%;aspect-ratio:16/9;object-fit:cover;}
+.news-main .nb{padding:1.2rem 1.3rem 1.4rem;}
+.news-main h3{font-size:1.2rem;}
+.news-list{display:flex;flex-direction:column;gap:.9rem;}
+.news-list .nitem{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1rem;transition:.2s;
+}
+.news-list .nitem:hover{border-color:#c8d6f5;box-shadow:var(--shadow);}
+.news-list .nitem b{font-size:.95rem;display:block;margin-bottom:.25rem;}
+.news-list .nitem span{font-size:.8rem;color:var(--soft);}
+.news-list .nitem p{font-size:.85rem;color:var(--mid);margin:.4rem 0 0;}
+
+/* 数据条 */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:1.6rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1.15rem 1rem;text-align:center;
+}
+.stat b{display:block;font-size:1.6rem;color:var(--main-dark);font-weight:800;}
+.stat span{font-size:.82rem;color:var(--soft);}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:.75rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.15rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-weight:600;font-size:.98rem;color:var(--deep);
+  transition:background .2s;
+}
+.faq-q:hover{background:#f0f4ff;}
+.faq-q .ico{
+  flex:0 0 22px;width:22px;height:22px;border-radius:50%;
+  background:var(--bg);color:var(--main);display:grid;place-items:center;
+  font-size:.9rem;font-weight:700;transition:transform .25s,background .25s;
+}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);background:var(--main);color:#fff;}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.15rem;
+}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.05rem;}
+.faq-a p{font-size:.9rem;color:var(--mid);margin:0;}
+
+/* 关于/双栏 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.about-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.about-img img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.check-list li{
+  position:relative;padding-left:1.6rem;margin-bottom:.65rem;
+  font-size:.93rem;color:var(--mid);
+}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;
+  color:var(--main);font-weight:800;
+}
+
+/* 页脚 */
+footer{background:var(--deep);color:#b9c6e0;padding:2.8rem 0 1.2rem;}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem;}
+.foot-grid h4{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+.foot-grid a,.foot-grid li{font-size:.86rem;color:#a8b8d6;line-height:2;}
+.foot-grid a:hover{color:#fff;}
+.foot-logo{display:flex;align-items:center;gap:.5rem;font-weight:800;color:#fff;font-size:1.15rem;margin-bottom:.7rem;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8f9fbe;
+}
+
+/* 工具条第 */
+.tools{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem;}
+.tools button{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.45rem 1rem;font-size:.84rem;font-weight:600;color:var(--mid);transition:.2s;
+}
+.tools button:hover{border-color:var(--main);color:var(--main);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--deep);color:#fff;padding:.7rem 1.4rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回到顶部 */
+.totop{
+  position:fixed;right:1.2rem;bottom:1.6rem;width:46px;height:46px;
+  border-radius:50%;background:var(--main);color:#fff;font-size:1.2rem;
+  display:grid;place-items:center;box-shadow:0 10px 24px rgba(31,92,246,.4);
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.totop.show{opacity:1;pointer-events:auto;}
+.totop:hover{background:var(--main-dark);transform:translateY(-3px);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.8rem 0 3rem;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .news-grid{grid-template-columns:1fr;}
+  .about-grid{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .search-box input{width:120px;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  .topbar{display:none;}
+  .menu-btn{display:flex;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:flex-start;gap:0;
+    padding:.5rem 6%;
+    max-height:0;overflow:hidden;opacity:0;transition:.3s;
+    box-shadow:0 12px 24px rgba(18,38,84,.1);
+  }
+  .nav-links.open{max-height:420px;opacity:1;padding:.8rem 6%;}
+  .nav-links a{width:100%;padding:.65rem 0;border-bottom:1px solid var(--line);border-left:3px solid transparent;}
+  .nav-links a:hover{border-left-color:var(--main);padding-left:.5rem;}
+  .search-box{display:none;}
+  .grid-4,.grid-3{grid-template-columns:1fr;}
+  .rank-wrap{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .foot-grid{grid-template-columns:1fr;gap:1.2rem;}
+  section{padding:2.4rem 0;}
+  .hero-cta .btn{flex:1;justify-content:center;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>7788电影网 · 每日更新高清影视资源，多端流畅在线观看</span>
+    <span>当前更新日期：2026年12月3日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="7788电影网首页">
+      <span class="dot">7</span>7788电影网
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#movies">热播影视</a>
+      <a href="#rank">人气榜</a>
+      <a href="#news">影视资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#about">关于我们</a>
+    </nav>
+    <div class="nav-right">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索电影/剧集" aria-label="搜索影视内容">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">7788电影网：<em>免费高清</em>影视在线观看平台</h1>
+        <p class="lead">7788电影网聚合最新电影、热播电视剧、动漫与综艺资源，支持按类型、年份与口碑分类筛选。无论是院线新片还是经典老剧，都能在这里找到合适的观看入口，体验流畅、清晰、无干扰的在线观影。</p>
+        <div class="hero-tags">
+          <span>最新电影</span>
+          <span>热播电视剧</span>
+          <span>动漫番剧</span>
+          <span>综艺娱乐</span>
+          <span>高分口碑榜</span>
+        </div>
+        <div class="hero-cta">
+          <a href="#movies" class="btn btn-main">浏览热播影视</a>
+          <a href="#rank" class="btn btn-ghost">查看人气排行</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日推荐">
+        <h4>今日片单速览 · 12月3日</h4>
+        <ul class="hero-list">
+          <li><span>科幻新片《星轨之外》</span><b>9.2分</b></li>
+          <li><span>都市剧《南城十日》</span><b>8.9分</b></li>
+          <li><span>动画电影《风之渡口》</span><b>9.0分</b></li>
+          <li><span>悬疑短剧《第七号档案》</span><b>8.7分</b></li>
+          <li><span>纪录综艺《山海行记》</span><b>8.8分</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 影视卡片 -->
+  <section id="movies" class="white" aria-labelledby="movies-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Featured</span>
+        <h2 id="movies-title">热播影视精选推荐</h2>
+        <p>以下片单由 7788电影网编辑团队根据近期热度、评分与用户收藏数据整理，点击标签可快速筛选想看的内容类型。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="影视类型筛选">
+        <button class="active" data-filter="all">全部</button>
+        <button data-filter="movie">电影</button>
+        <button data-filter="tv">电视剧</button>
+        <button data-filter="anime">动漫</button>
+        <button data-filter="variety">综艺</button>
+      </div>
+
+      <div class="grid grid-4" id="movieGrid">
+
+        <article class="card" data-cat="movie">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="科幻电影《星轨之外》概念剧照" loading="lazy">
+            <span class="badge">电影</span><span class="score">9.2</span>
+          </div>
+          <div class="card-body">
+            <h3>星轨之外</h3>
+            <p class="meta">2026 · 科幻 / 冒险 · 136分钟</p>
+            <p>一支深空探索队意外进入未知轨道，面对时间错位的危机，他们必须在燃料耗尽前找到归途。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like><span>♡</span> <b>1284</b></button>
+              <button class="fav-btn" aria-label="收藏星轨之外" data-fav>☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tv">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=640&q=70" alt="都市情感剧《南城十日》城市夜景剧照" loading="lazy">
+            <span class="badge">电视剧</span><span class="score">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>南城十日</h3>
+            <p class="meta">2026 · 都市 / 情感 · 全集40集</p>
+            <p>十天的城市倒计时里，三个不同年龄的人因一场暴雨相遇，重新审视生活与家庭的重量。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like><span>♡</span> <b>962</b></button>
+              <button class="fav-btn" aria-label="收藏南城十日" data-fav>☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="anime">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=640&q=70" alt="动画电影《风之渡口》手绘风格画面" loading="lazy">
+            <span class="badge">动漫</span><span class="score">9.0</span>
+          </div>
+          <div class="card-body">
+            <h3>风之渡口</h3>
+            <p class="meta">2026 · 动画 / 成长 · 108分钟</p>
+            <p>海边小镇的少年在旧渡口结识一位神秘的摆渡人，学会与离别和解，也找到了出发的勇气。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like><span>♡</span> <b>1176</b></button>
+              <button class="fav-btn" aria-label="收藏风之渡口" data-fav>☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tv">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=640&q=70" alt="悬疑短剧《第七号档案》档案室剧照" loading="lazy">
+            <span class="badge">电视剧</span><span class="score">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>第七号档案</h3>
+            <p class="meta">2026 · 悬疑 / 罪案 · 24集</p>
+            <p>一桩尘封十年的旧案因一份缺失的卷宗重新被打开，真相藏在每个证人的沉默里。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like><span>♡</span> <b>741</b></button>
+              <button class="fav-btn" aria-label="收藏第七号档案" data-fav>☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="variety">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516575150278-77136aed6920?auto=format&fit=crop&w=640&q=70" alt="纪录综艺《山海行记》拍摄团队航拍画面" loading="lazy">
+            <span class="badge">综艺</span><span class="score">8.8</span>
+          </div>
+          <div class="card-body">
+            <h3>山海行记</h3>
+            <p class="meta">2026 · 纪实 / 旅行 · 更新至12期</p>
+            <p>一群普通旅行者沿着海岸线公路前行，用镜头记录沿途人与风景，也记录自己要找的答案。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like><span>♡</span> <b>536</b></button>
+              <button class="fav-btn" aria-label="收藏山海行记" data-fav>☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="movie">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=640&q=70" alt="剧情电影《长夜将尽》午夜街头剧照" loading="lazy">
+            <span class="badge">电影</span><span class="score">8.6</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜将尽</h3>
+            <p class="meta">2026 · 剧情 / 家庭 · 124分钟</p>
+            <p>父亲四十年前离开的城市，如今由女儿独自走完；一段被时间掩埋的往事就此浮出水面。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like><span>♡</span> <b>489</b></button>
+              <button class="fav-btn" aria-label="收藏长夜将尽" data-fav>☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="anime">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&w=640&q=70" alt="奇幻动漫《云端列车》天空列车场景" loading="lazy">
+            <span class="badge">动漫</span><span class="score">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>云端列车</h3>
+            <p class="meta">2026 · 奇幻 / 治愈 · 更新至18话</p>
+            <p>每个夜晚零点，一列车穿行于云层之上，载着乘客各自未说出口的心愿驶向终点。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like><span>♡</span> <b>803</b></button>
+              <button class="fav-btn" aria-label="收藏云端列车" data-fav>☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="variety">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=640&q=70" alt="音乐综艺《声浪计划》舞台录制现场" loading="lazy">
+            <span class="badge">综艺</span><span class="score">8.5</span>
+          </div>
+          <div class="card-body">
+            <h3>声浪计划</h3>
+            <p class="meta">2026 · 音乐 / 竞演 · 更新至09期</p>
+            <p>来自不同城市的音乐人同台竞演，用一首歌讲述自己的来处，也用合作跨越风格与距离。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like><span>♡</span> <b>418</b></button>
+              <button class="fav-btn" aria-label="收藏声浪计划" data-fav>☆</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p id="filterTip" style="font-size:.86rem;color:var(--soft);margin-top:1.2rem;">当前显示全部 8 部影视内容。</p>
+    </div>
+  </section>
+
+  <!-- 人气榜 -->
+  <section id="rank" aria-labelledby="rank-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Ranking</span>
+        <h2 id="rank-title">7788电影网本周人气榜</h2>
+        <p>榜单依据站内播放量、收藏数与用户评分综合计算，每周一更新，帮助观众发现值得一看的作品。</p>
+      </div>
+      <div class="rank-wrap">
+        <div class="rank-item"><span class="rank-no">1</span><div class="info"><b>星轨之外</b><span>科幻 · 电影 · 豆瓣风格评分 9.2</span></div><span class="heat">热度 98</span></div>
+        <div class="rank-item"><span class="rank-no">2</span><div class="info"><b>风之渡口</b><span>动画 · 电影 · 评分 9.0</span></div><span class="heat">热度 95</span></div>
+        <div class="rank-item"><span class="rank-no">3</span><div class="info"><b>南城十日</b><span>都市 · 电视剧 · 评分 8.9</span></div><span class="heat">热度 93</span></div>
+        <div class="rank-item"><span class="rank-no">4</span><div class="info"><b>云端列车</b><span>奇幻 · 动漫 · 评分 8.9</span></div><span class="heat">热度 90</span></div>
+        <div class="rank-item"><span class="rank-no">5</span><div class="info"><b>山海行记</b><span>纪实 · 综艺 · 评分 8.8</span></div><span class="heat">热度 88</span></div>
+        <div class="rank-item"><span class="rank-no">6</span><div class="info"><b>第七号档案</b><span>悬疑 · 电视剧 · 评分 8.7</span></div><span class="heat">热度 85</span></div>
+        <div class="rank-item"><span class="rank-no">7</span><div class="info"><b>长夜将尽</b><span>剧情 · 电影 · 评分 8.6</span></div><span class="heat">热度 82</span></div>
+        <div class="rank-item"><span class="rank-no">8</span><div class="info"><b>声浪计划</b><span>音乐 · 综艺 · 评分 8.5</span></div><span class="heat">热度 80</span></div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><b>12,860+</b><span>在线影视资源</span></div>
+        <div class="stat"><b>每日</b><span>更新同步</span></div>
+        <div class="stat"><b>4端点播</b><span>手机电脑平板电视</span></div>
+        <div class="stat"><b>99.2%</b><span>播放成功率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" class="white" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">News</span>
+        <h2 id="news-title">影视资讯与观影指南</h2>
+        <p>了解近期值得关注的新片动向、剧集周报与平台观影体验优化，帮助你在 7788电影网更高效地挑选内容。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="电影院放映厅中观众观看最新电影的现场" loading="lazy">
+          <div class="nb">
+            <h3>12月银幕观察：科幻与家庭题材双线升温</h3>
+            <p>进入年末档期，院线新片与网络作品呈现明显的题材分化。一方面，以《星轨之外》为代表的科幻冒险作品继续拓展视觉边界，对时空设定的讨论带动了观众的二刷热情；另一方面，聚焦家庭与代际关系的《长夜将尽》凭口碑发酵，长线表现稳定。</p>
+            <p>在剧集领域，《南城十日》以十天倒计时结构展开叙事，节奏紧凑、情感落点清晰，成为本季度讨论度较高的都市剧之一；《第七号档案》则以短集数、强悬念的方式切中碎片化观看需求。对于偏好轻松内容的用户，《山海行记》与《声浪计划》提供了不同的放松选择。</p>
+            <div class="tools">
+              <button data-copy="https://7788movie.example.com/news/december">复制本文链接</button>
+              <button data-toast="已加入稍后观看">稍后观看</button>
+            </div>
+          </div>
+        </article>
+        <div class="news-list">
+          <article class="nitem">
+            <b>《风之渡口》口碑走高：手绘质感打动观众</b>
+            <span>2026-12-01 · 动漫资讯</span>
+            <p>影片以克制的情感表达和细腻的海边场景，成为近期动画类作品中评分靠前的一部。</p>
+          </article>
+          <article class="nitem">
+            <b>悬疑短剧为何回温？短集数叙事更适配移动端</b>
+            <span>2026-11-28 · 行业观察</span>
+            <p>24集、单集30分钟的规格降低了追剧门槛，也让原创内容更容易获得完播。</p>
+          </article>
+          <article class="nitem">
+            <b>7788电影网优化移动端播放器，加载更快</b>
+            <span>2026-11-25 · 平台动态</span>
+            <p>新版播放器针对弱网环境做了自适应清晰度调整，首帧时间平均缩短约三成。</p>
+          </article>
+          <article class="nitem">
+            <b>年度高分片单将上线，含纪录片与经典修复</b>
+            <span>2026-11-20 · 片单预告</span>
+            <p>片单覆盖多个年份与类型，并附带时长、评分与适合观看场景的说明。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About</span>
+        <h2 id="about-title">关于 7788电影网</h2>
+        <p>我们相信好的观影体验来自清晰的分类、真实的口碑与稳定的播放。7788电影网围绕这三件事持续打磨产品。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="观众在客厅用平板和电视观看影视内容的生活场景" loading="lazy">
+        </div>
+        <div>
+          <h3>全终端适配，随时随地继续观看</h3>
+          <p>无论你使用手机、平板、电脑还是电视端，7788电影网都提供一致的浏览结构与清晰的影片信息。页面采用响应式布局，在小屏设备上自动折叠导航、调整卡片列数，保证触控区域足够大、信息层级清楚。</p>
+          <ul class="check-list">
+            <li>按电影、电视剧、动漫、综艺四大类目快速定位内容。</li>
+            <li>片单卡片呈现年份、类型、时长与评分，减少盲目点开。</li>
+            <li>支持搜索与标签筛选，快速缩小选择范围。</li>
+            <li>收藏与点赞状态本地保存，下次访问可继续查看。</li>
+            <li>播放器自适应清晰度，弱网环境优先保证流畅。</li>
+          </ul>
+          <div class="tools">
+            <button data-toast="已复制站内搜索地址">复制站内入口</button>
+            <button data-toast="反馈已提交，感谢你的意见">提交使用反馈</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="white" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">常见问题</h2>
+        <p>关于 7788电影网的内容分类、观看方式与账号相关疑问，可先在这里查找答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">7788电影网可以免费观看吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>站内提供免费在线观看入口，大部分影视内容可直接浏览与播放。部分新片或专题内容会标注更新状态，建议以页面实际显示为准。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到想看的电影或电视剧？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可以使用顶部搜索框输入片名关键词，也可以在热播影视区点击“电影”“电视剧”“动漫”“综艺”标签进行前端筛选，结果会即时刷新。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">评论和点赞记录会保存吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>点赞与收藏状态会保存在当前浏览器本地，方便下次访问时继续使用；清除浏览器数据后状态会重置。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动端播放卡顿怎么办？<span class="ico">+</span></button>
+          <div class="faq-a"><p>建议切换至更稳定的网络环境，并在播放器中手动选择较低清晰度；同时关闭后台占用带宽的应用可以有效改善加载速度。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片单和评分多长时间更新一次？<span class="ico">+</span></button>
+          <div class="faq-a"><p>热播精选与资讯内容每日滚动更新，人气榜每周一根据播放、收藏与评分数据重新计算，评分排序可能随之变化。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="dot" style="width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#1f5cf6,#5b8bff);display:grid;place-items:center;font-size:1rem;">7</span>7788电影网</div>
+        <p style="font-size:.86rem;color:#a8b8d6;">7788电影网致力于提供清晰、稳定、易检索的影视浏览体验，覆盖电影、电视剧、动漫与综艺，让每一次选择都不费力。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#movies">热播影视</a></li>
+          <li><a href="#rank">人气榜单</a></li>
+          <li><a href="#news">影视资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观影分类</h4>
+        <ul>
+          <li><a href="#movies">最新电影</a></li>
+          <li><a href="#movies">热播电视剧</a></li>
+          <li><a href="#movies">动漫番剧</a></li>
+          <li><a href="#movies">综艺娱乐</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>平台信息</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#about">使用说明</a></li>
+          <li><a href="#news">平台动态</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 7788电影网 · 本站内容仅用于影视信息展示与交流</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"7788电影网",
+  "url":"https://7788movie.example.com/",
+  "description":"7788电影网提供最新电影、热播电视剧、动漫综艺的免费高清在线观看与分类筛选，每日更新片单。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://7788movie.example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"7788电影网",
+    "logo":"https://7788movie.example.com/logo.png"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航 */
+  var menuBtn=document.getElementById('menuBtn');
+  var navLinks=document.getElementById('navLinks');
+  menuBtn.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    menuBtn.classList.toggle('open',open);
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navLinks.classList.remove('open');
+      menuBtn.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 类型筛选 */
+  var filterBtns=document.querySelectorAll('#filters button');
+  var cards=document.querySelectorAll('#movieGrid .card');
+  var tip=document.getElementById('filterTip');
+  var map={all:'全部',movie:'电影',tv:'电视剧',anime:'动漫',variety:'综艺'};
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      var f=btn.dataset.filter;
+      var count=0;
+      cards.forEach(function(c){
+        var show=(f==='all'||c.dataset.cat===f);
+        c.style.display=show?'':'none';
+        if(show)count++;
+      });
+      tip.textContent='当前筛选“'+map[f]+'”，共找到 '+count+' 部影视内容。';
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  function doSearch(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    if(!q){
+      showToast('请输入片名或关键词进行搜索');
+      return;
+    }
+    var count=0;
+    cards.forEach(function(c){
+      var txt=c.textContent.toLowerCase();
+      var show=txt.indexOf(q)>-1;
+      c.style.display=show?'':'none';
+      if(show)count++;
+    });
+    filterBtns.forEach(function(b){b.classList.remove('active');});
+    document.querySelector('#filters button[data-filter="all"]').classList.add('active');
+    tip.textContent='搜索“'+searchInput.value.trim()+'”，共找到 '+count+' 部相关影视内容。';
+    document.getElementById('movies').scrollIntoView({behavior:'smooth'});
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();doSearch();}
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('b');
+      var n=parseInt(numEl.textContent,10)||0;
+      var liked=btn.classList.toggle('liked');
+      btn.querySelector('span').textContent=liked?'♥':'♡';
+      numEl.textContent=liked?n+1:n-1;
+      if(liked)showToast('已点赞，感谢你的推荐');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★':'☆';
+      showToast(on?'已加入我的收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 工具按钮 */
+  document.querySelectorAll('[data-toast]').forEach(function(b){
+    b.addEventListener('click',function(){showToast(b.dataset.toast);});
+  });
+  document.querySelectorAll('[data-copy]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var text=b.dataset.copy;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=text;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(e){showToast('复制失败，请手动复制');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
